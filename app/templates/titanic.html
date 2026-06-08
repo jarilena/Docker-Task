@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Titanic</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+    <header>
+        <h1>Titanic Analyse</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/titanic">Titanic</a>
+            <a href="https://github.com/jarile1" target="_blank">About</a>
+        </nav>
+        <p>Erste 5 Zeilen des Titanic-Datensatzes und ein Diagramm.</p>
+    </header>
+
+    <main>
+        <h2>Erste 5 Zeilen</h2>
+        {{ table|safe }}
+
+        <h2>Überlebende nach Geschlecht</h2>
+        <img src="{{ url_for('static', filename='survivors_by_sex.png') }}" alt="Diagramm Überlebende nach Geschlecht" width="600">
+    </main>
+
+    <footer>
+        <p>Erstellt von Jarilena</p>
+    </footer>
+</body>
+</html>

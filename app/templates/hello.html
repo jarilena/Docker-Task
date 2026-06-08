@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+    <header>
+        <h1>Meine Docker Flask Website</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/titanic">Titanic</a>
+            <a href="https://github.com/jarile1" target="_blank">About</a>
+        </nav>
+        <p>Willkommen auf meiner kleinen Webanwendung.</p>
+    </header>
+
+    <main>
+        <h2>Besucherzähler</h2>
+        <p>Diese Seite wurde <strong>{{ count }}</strong> mal besucht.</p>
+
+        <p>
+            <a href="https://www.hwr-berlin.de/" target="_blank">Zur HWR Berlin</a>
+        </p>
+
+        <h2>Bild</h2>
+        <img src="{{ url_for('static', filename='image.jpg') }}" alt="Mein Bild" width="500">
+
+    </main>
+
+    <footer>
+        <p>Erstellt von Jarilena</p>
+    </footer>
+</body>
+</html>

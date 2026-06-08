@@ -1,0 +1,10 @@
+.env
+venv
+.venv
+.idea
+.ipynb_checkpoints
+.vscode
+.DS_Store
+.git
+.gitignore
+__pycache__
